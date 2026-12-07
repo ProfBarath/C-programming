@@ -1,29 +1,31 @@
-#include<stdio.h>
+#include <stdio.h>
+
 int main()
-
 {
-
-    int n,digit,sum;
-    scanf("%d",&n);
-
-
-    while (n >= 10)
+    int num;
+    
+    printf("Enter a number : ");
+    scanf("%d",&num);
+    
+    if(num >= 0 && num <= 9)
     {
-        sum = 0;
-
-        while (n != 0)
-        {
-            digit = n % 10;
-            sum = digit + sum;
-            n = n/10;
-        }
-        
-        n = sum;
-
-    
-        
+        printf("Single digit");
     }
-
-    printf("%d",n);
     
+    else if(num >= 10 && num <= 99)
+    {
+        printf("Double digit");
+    }
+    
+    else if(num >= 100 && num <= 999)
+    {
+        printf("Triple digit");
+    }
+    
+    else
+    {    
+        printf("More than triple digit");
+    }
+    
+    return 0;
 }
